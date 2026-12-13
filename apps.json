@@ -1,5 +1,17 @@
 [
   {
+    "id": "thai-pao-",
+    "name": "Thai-PaO ဘာသာပြန်",
+    "icon": "📱",
+    "tag": "v1.0.24",
+    "category": "featured",
+    "keywords": "Thai to PaO language translator app.",
+    "shortDesc": "ထိုင်း_ပအိုဝ်း_မြန်မာ_ရှမ်း ဗားရှင်းအသစ်ထွက်လာပါပီဗျာ",
+    "fullDesc": "လျှင်မြန်စွာဘာသာပြန်ဆိုနိုင်သည်",
+    "screenshot": "",
+    "downloadUrl": "https://github.com/paoh50311/thai-pao-translator/releases/download/latest/Thai-PaO.apk"
+  },
+  {
     "id": "apk-forge",
     "name": "APK_Forge",
     "icon": "📱",
